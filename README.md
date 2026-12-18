@@ -1,6 +1,6 @@
 ![Basalte Outils](assets/banniere.png)
 
-<p align="center">![Licence MIT](https://img.shields.io/badge/licence-MIT-386BFF) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-00D9FF) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-386BFF)</p>
+<p align="center"><img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-386BFF"> <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-00D9FF"> <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1%2B-386BFF"></p>
 
 <p align="center"><b>Tout ce qui tient le reste debout : installer Hermes, piloter le PC de l'IA à distance, le régler, le sauvegarder, et y déployer les changements.</b></p>
 
